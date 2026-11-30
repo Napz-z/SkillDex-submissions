@@ -5,7 +5,8 @@
 This repository is the public intake channel for **[SkillDex](https://skilldex.io)**, a curated agent skills marketplace for Claude Code, Codex, Cursor, and Gemini. Every listing on SkillDex is checked against its upstream source and records the original repository, license, reviewed commit, and review date.
 
 - **Browse the directory:** [skilldex.io](https://skilldex.io)
-- **Submit a skill or correction:** [Open the submission form](https://github.com/Napz-z/SkillDex-submissions/issues/new?template=skill.yml)
+- **Submit a new skill:** [Open the skill form](https://github.com/Napz-z/SkillDex-submissions/issues/new?template=skill.yml)
+- **Report a correction:** [Open the correction form](https://github.com/Napz-z/SkillDex-submissions/issues/new?template=correction.yml)
 
 > Website source code is maintained separately. All submissions and corrections in this repository are public—please do not include secrets or private personal data.
 
@@ -55,5 +56,5 @@ This repository is the public intake channel for **[SkillDex](https://skilldex.i
 ## How to Contribute
 
 1. Check whether the skill is already listed on [skilldex.io](https://skilldex.io/skills).
-2. Open the **[Skill / Correction Form](https://github.com/Napz-z/SkillDex-submissions/issues/new?template=skill.yml)**.
-3. Include the upstream repository or `SKILL.md` URL, category, short summary, and license link.
+2. To suggest a new skill, open the **[New Skill Form](https://github.com/Napz-z/SkillDex-submissions/issues/new?template=skill.yml)** and include the upstream repository or `SKILL.md` URL, category, short summary, and license link.
+3. To fix an outdated link, license, or description on an existing listing, open the **[Correction Form](https://github.com/Napz-z/SkillDex-submissions/issues/new?template=correction.yml)**.
