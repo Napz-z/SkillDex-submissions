@@ -1,14 +1,11 @@
-name: Suggest a skill or correction
-description: Suggest a source-verifiable agent skill or correct an existing entry
+name: Suggest a new skill
+description: Suggest a source-verifiable open-source agent skill for SkillDex
 title: "[Skill] "
 body:
-  - type: dropdown
-    id: request
+  - type: markdown
     attributes:
-      label: Request type
-      options: [New skill, Correction]
-    validations:
-      required: true
+      value: |
+        **Before submitting:** SkillDex curates standalone, community-adopted open-source agent skills. We do **not** accept thin promotional wrappers around commercial SaaS/paid APIs, automated/AI bulk directory submissions, or single-purpose promotional shell repositories.
   - type: input
     id: name
     attributes:
@@ -31,8 +28,8 @@ body:
   - type: textarea
     id: description
     attributes:
-      label: Short description or correction
-      description: Summarize in at most 200 characters. For corrections, identify the page and outdated statement.
+      label: Short description
+      description: Summarize what the skill does in at most 200 characters.
     validations:
       required: true
   - type: input
@@ -49,14 +46,12 @@ body:
     id: tags
     attributes:
       label: Tags (optional)
-  - type: input
-    id: website
-    attributes:
-      label: Website or social profile (optional)
   - type: checkboxes
     id: privacy
     attributes:
-      label: Public submission
+      label: Submission checklist
       options:
         - label: I have not included secrets or private personal data.
+          required: true
+        - label: This is not a thin promotional wrapper for a commercial SaaS/paid API or an automated bulk directory submission.
           required: true
