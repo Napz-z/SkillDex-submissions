@@ -46,6 +46,12 @@ This repository is the public intake channel for **[SkillDex](https://skilldex.i
 3. **Clear scope**: We distinguish standalone skills from collections, CLI tools, and MCP servers.
 4. **Honest provenance**: Each published entry records the reviewed commit and review date without invented ratings or unverified runtime claims.
 
+## What We Don't Accept
+
+- **Commercial SaaS / paid API wrappers**: Thin promotional wrappers around proprietary or paid SaaS APIs without standalone open-source value.
+- **Automated or bulk directory submissions**: AI-assisted mass submissions or link-building posts distributed across directories.
+- **Single-purpose promotional shell repos**: Repositories without real community adoption, maintenance history, or practical open-source usage.
+
 ## How to Contribute
 
 1. Check whether the skill is already listed on [skilldex.io](https://skilldex.io/skills).
